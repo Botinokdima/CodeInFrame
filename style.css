@@ -8,7 +8,7 @@
 }
 
 html {
-    background: url(bg_web.webp) center/cover;
+    background: url(new_bg_web_2.webp) center/cover;
     user-select: none;
 }
 
@@ -146,23 +146,23 @@ select {
 }
 
 #start_js_block {
-    background: url(block_js.webp) center/cover;
+    background: url(new_block_js.webp) center/cover;
 }
 
 #start_html_block {
-    background: url(block_html.webp) center/cover;
+    background: url(new_block_html.webp) center/cover;
 }
 
 #start_css_block {
-    background: url(block_css.webp) center/cover;
+    background: url(new_block_css.webp) center/cover;
 }
 
 #start_bookmarks_block {
-    background: url(block_bookmarks.webp) center/cover;
+    background: url(new_block_bookmarks_2.png) center/cover;
 }
 
 #online_generator {
-    background: url(online_1.webp) center/cover;
+    background: url(new_online.webp) center/cover;
 }
 
 .menu_block {
@@ -170,7 +170,7 @@ select {
     height: 225px;
     border: 2px solid beige;
     border-radius: 10px;
-    background: url(menu.webp) no-repeat center/cover;
+    background: url(new_menu.webp) no-repeat center/cover;
     margin: 20px;
     font-size: 45px;
     color: orange;
