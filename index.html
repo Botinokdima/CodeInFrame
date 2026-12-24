@@ -6,15 +6,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preload" href="MYFONT/Sol-Kol.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="fa.ico" sizes="96x96" />
-    <link rel="stylesheet" href="style.css?ver=1.2">
+    <link rel="stylesheet" href="style.css?ver=1.3">
     <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.js"></script>
     <title>JS HTML CSS</title>
 </head>
 
 <body>
 
+
+    <div id="block_num_theme">
+        <select id="change_theme">
+            <option value="0">DEFOULT</option>
+            <option value="1">BLUE</option>
+            <option value="2">GREEN</option>
+            <option value="3">RED</option>
+            <option value="4">WHITE</option>
+        </select>
+    </div>
+
     <div id="block_searh">
-        <select>
+        <select id="change_search">
             <option value="JS">JS</option>
             <option value="HTML">HTML</option>
             <option value="CSS">CSS</option>
@@ -45,8 +56,8 @@
     </div>
 
 
-    <script src="category_data.js?ver=1.2"></script>
-    <script src="render.js?ver=1.2"></script>
+    <script src="category_data.js?ver=1.3"></script>
+    <script src="render.js?ver=1.3"></script>
     <!-- <script src="category_data.js?ver=1.2"></script> -->
 
 </body>

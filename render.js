@@ -12,8 +12,10 @@ let over = document.querySelector('.over');
 let imgOver = document.querySelector('.imgOver');
 let wrapImgSize = document.querySelector('#wrap_img_size');
 let btnView = document.querySelector('#btn_view');
+let blockNumTheme = document.querySelector('#block_num_theme');
+let blockNumThemeSelect = blockNumTheme.querySelectorAll('#change_theme');
 
-
+let arrThemeMenu = ['theme_default/menu.webp', 'theme_blue/menu.webp', 'theme_green/menu.webp', 'theme_red/menu.webp', 'theme_white/menu.webp'];
 
 // Поиск
 let blockSearh = document.querySelector('#block_searh');
@@ -22,7 +24,7 @@ blockSearh.style.width = `${navContainer.getBoundingClientRect().width - 40}px`;
 blockSearh.style.left = `${navContainer.getBoundingClientRect().left + 20}px`;
 
 let inpSearch = document.querySelector('#search');
-let btnSwitcher = document.querySelector('select');
+let btnSwitcher = document.querySelector('#change_search');
 let objSearch = objJS;
 let addSearch = false;
 
@@ -90,6 +92,7 @@ function renderCategory(e) {
     step++;
     mainContainer.innerHTML = '';
     navContainer.classList.add('active');
+    if (!window.matchMedia('(max-width: 480px)').matches) blockNumTheme.style.display = 'none';
     if (!window.matchMedia('(max-width: 480px)').matches) btnBack.forEach(elem => elem.classList.add('active'));
 
     for (const key in obj) {
@@ -98,7 +101,7 @@ function renderCategory(e) {
 
       if (key != 'path') {
         let menuBox = createElems('div', mainContainer, folder[0], 'menu_block', key);
-
+        menuBox.style.background = `url(${arrThemeMenu[+localStorage.getItem('color')]})no-repeat center/cover`;
         menuBox.addEventListener('click', function (e) {
 
           step = 1;
@@ -142,6 +145,7 @@ function renderCategory(e) {
     btnBack.forEach(elem => elem.classList.remove('active'));
     navContainer.classList.remove('active');
     blockSearh.classList.remove('active');
+    if (!window.matchMedia('(max-width: 480px)').matches) blockNumTheme.style.display = '';
   }
 
 }
@@ -152,6 +156,7 @@ for (const elems of btnBack) elems.addEventListener('pointerdown', e => e.stopPr
 
 // Блок закладок
 startBookmarksBlock.addEventListener('click', function () {
+  //btnBack.forEach(elem => elem.classList.add('active'));
   mainContainer.innerHTML = '';
 
   for (const elems of arrBOOKMARKS) {
@@ -308,8 +313,8 @@ function viewBox(e) {
 let stopTimerOut
 mainContainer.addEventListener('pointerdown', (e) => {
 
-  if (document.querySelectorAll('.box').length != 0 && window.matchMedia('(max-width: 480px)').matches || document.querySelectorAll('.menu_block').length != 0 && window.matchMedia('(max-width: 480px)').matches) {
-
+  //if (document.querySelectorAll('.box').length != 0 && window.matchMedia('(max-width: 480px)').matches || document.querySelectorAll('.menu_block').length != 0 && window.matchMedia('(max-width: 480px)').matches) {
+  if (window.matchMedia('(max-width: 480px)').matches) {
     btnBack.forEach(elem => elem.classList.add('active'));
     if (step == 1 && window.matchMedia('(max-width: 480px)').matches) btnView.style.display = 'block';
 
@@ -325,10 +330,38 @@ mainContainer.addEventListener('pointerdown', (e) => {
 let sortCategory = obj => Object.fromEntries(Object.entries(obj).sort());
 
 
+// Переключение темы
+let arrThemeElems = [document.documentElement, content[0], content[1], content[2], content[3], content[4]];
+
+let objThemeStyle = {
+  htmlStyle: ['theme_default/bg_web.webp', 'theme_blue/bg_web.webp', 'theme_green/bg_web.webp', 'theme_red/bg_web.webp', 'theme_white/bg_web.webp'],
+  start_js_blockStyle: ['theme_default/block_js.webp', 'theme_blue/block_js.webp', 'theme_green/block_js.webp', 'theme_red/block_js.webp', 'theme_white/block_js.webp'],
+  start_html_blockStyle: ['theme_default/block_html.webp', 'theme_blue/block_html.webp', 'theme_green/block_html.webp', 'theme_red/block_html.webp', 'theme_white/block_html.webp'],
+  start_css_blockStyle: ['theme_default/block_css.webp', 'theme_blue/block_css.webp', 'theme_green/block_css.webp', 'theme_red/block_css.webp', 'theme_white/block_css.webp'],
+  online_generatorStyle: ['theme_default/online.webp', 'theme_blue/online.webp', 'theme_green/online.webp', 'theme_red/online.webp', 'theme_white/online.webp'],
+  start_bookmarks_blockStyle: ['theme_default/block_bookmarks.webp', 'theme_blue/block_bookmarks.webp', 'theme_green/block_bookmarks.webp', 'theme_red/block_bookmarks.webp', 'theme_white/block_bookmarks.webp'],
+}
 
 
+for (const elems of blockNumThemeSelect) {
+  elems.addEventListener('change', () => {
+    changingColorTheme(elems.value);
+    localStorage.setItem('color', elems.value);
+  })
+}
 
+changingColorTheme(+localStorage.getItem('color'));
+blockNumThemeSelect[0].children[+localStorage.getItem('color')].setAttribute('selected', '');
 
+function changingColorTheme(numTheme) {
+  for (let i = 0; i < arrThemeElems.length; i++) {
+    let arrObjThemeStyle = [];
 
+    for (const key in objThemeStyle) {
+      arrObjThemeStyle.push(objThemeStyle[key][numTheme]);
+    }
+    arrThemeElems[i].style.background = `url(${arrObjThemeStyle[i]}) no-repeat center/cover`;
+  }
+}
 
-
+if (window.matchMedia('(max-width: 480px)').matches) blockNumTheme.style.display = 'none';

@@ -8,7 +8,7 @@
 }
 
 html {
-    background: url(new_bg_web_2.webp) center/cover;
+    background: url(theme_default/bg_web.webp) center/cover;
     user-select: none;
 }
 
@@ -21,6 +21,15 @@ body {
     font-family: 'MyFont', sans-serif;
     /* font-family: 'my-font'; */
     /* overscroll-behavior:none; */
+}
+
+#block_num_theme {
+    position: absolute;
+    right: 0;
+}
+
+#change_theme>option {
+    color: gray !important;
 }
 
 #block_searh {
@@ -65,6 +74,7 @@ select {
     font-family: inherit;
     color: #cecebf;
     text-align: center;
+    cursor: pointer;
 
     &:focus-visible {
         outline: none;
@@ -146,23 +156,24 @@ select {
 }
 
 #start_js_block {
-    background: url(new_block_js.webp) center/cover;
+    background: url(theme_default/block_js.webp) center/cover;
+    position: relative;
 }
 
 #start_html_block {
-    background: url(new_block_html.webp) center/cover;
+    background: url(theme_default/block_html.webp) center/cover;
 }
 
 #start_css_block {
-    background: url(new_block_css.webp) center/cover;
+    background: url(theme_default/block_css.webp) center/cover;
 }
 
 #start_bookmarks_block {
-    background: url(new_block_bookmarks_2.png) center/cover;
+    background: url(theme_default/block_bookmarks.webp) center/cover;
 }
 
 #online_generator {
-    background: url(new_online.webp) center/cover;
+    background: url(theme_default/online.webp) center/cover;
 }
 
 .menu_block {
@@ -170,7 +181,7 @@ select {
     height: 225px;
     border: 2px solid beige;
     border-radius: 10px;
-    background: url(new_menu.webp) no-repeat center/cover;
+    background: url(theme_default/menu.webp) no-repeat center/cover;
     margin: 20px;
     font-size: 45px;
     color: orange;
@@ -464,5 +475,21 @@ img {
 
     .imgOver {
         width: 90%;
+    }
+}
+
+
+
+
+@media screen and (min-width: 1270px) and (max-width: 5000px) {
+    #start_js_block:after {
+        content: '';
+        width: 150px;
+        height: 150px;
+        background: url(christmas.png)no-repeat center/cover;
+        position: absolute;
+        left: -70px;
+        top: -70px;
+        transform: rotate(-30deg);
     }
 }
