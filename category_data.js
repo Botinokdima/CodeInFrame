@@ -20,7 +20,8 @@ let objJS = {
   'Деструктуризация/Destrukturizaciya': ['1.jpeg https://'],
   'Set/Set': ['1.webp https://doka.guide/js/set/', '2.webp https://'],
   'Map/Map': ['1.webp https://doka.guide/js/array-map/'],
-  'Создание-элемента/Sozdanie-elementa': ['1.jpeg https://', '2.png https://'],
+  'Создание-элемента/Sozdanie-elementa': ['1.jpeg https://', '2.png https://', '3.webp https://clck.ru/3XvrSh'],
+  'Потомки-элементов/Potomki-elementov': ['1.webp https://'],
   'Метрики-элементов/Metriki-elementov': ['1.webp https://learn.javascript.ru/size-and-scroll', '2.webp https://'],
   'Метрики-окна/Metriki-okna': ['1.webp https://', '2.webp https://'],
   'GetBoundingClientRect()/GetBoundingClientRect()': ['1.webp https://clck.ru/3V3vGU'],
@@ -50,6 +51,7 @@ let objHTML = {
   'Mark/Mark': ['1.webp https://'],
   'Meta/Meta': ['1.webp https://'],
   'Img/Img': ['1.webp https://', '2.webp https://'],
+  'A/A': ['1.webp https://'],
   'Progress/Progress': ['1.webp https://'],
   'Hr/Hr': ['1.webp https://'],
   'Favicon/Favicon': ['1.webp https://'],
@@ -60,6 +62,7 @@ let objHTML = {
 }
 
 let objCSS = {
+  'A/A': ['1.webp https://'],
   'Flex/Flex': ['1.jpg https://clck.ru/3UCs5z', 'article.png https://clck.ru/3Tmyte', '2.webp https://', '3.webp https://clck.ru/3V3vPJ'],
   'Grid/Grid': ['1.png https://clck.ru/3UCs7F', '2.jpeg https://', '3.webp https://clck.ru/3V3vPJ', '4.webp https://clck.ru/3VALf4', '5.webp https://'],
   'Place-Items/Place-Items': ['1.webp https://doka.guide/css/place-items/'],
