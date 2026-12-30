@@ -6,7 +6,7 @@ let objJS = {
   ],
   'Объекты/Obekty': ['1.webp https://clck.ru/3UUbQD', '2.webp https://metanit.com/web/javascript/4.1.php', '3.webp https://', '4.webp https://', '5.webp https://clck.ru/3VX3DH', '6.webp https://'],
   'Числа/Chisla': ['1.png https://', '2.png https://', '3.png https://', '4.png https://', '5.png https://', '6.png https://', '7.png https://', '8.png https://', '9.png https://', '10.png https://', '11.webp https://'],
-  'Строки/Stroki': ['1.jpg https://', '2.jpeg https://', '3.webp https://', '4.webp https://'],
+  'Строки/Stroki': ['1.jpg https://', '2.jpeg https://', '3.webp https://', '4.webp https://','5.webp https://'],
   'События/Sobytiya': ['1.png https://', '2.png https://', '3.png https://', '4.png https://', '5.png https://', '6.png https://', '7.png https://', '8.png https://', '9.png https://', '10.png https://', '11.png https://',
     '12.png https://', '13.webp https://', '14.webp https://clck.ru/3UHB9t', '15.webp https://html-plus.in.ua/events-pointerdown-pointerup-pointermove/'
   ],
@@ -54,6 +54,7 @@ let objHTML = {
   'A/A': ['1.webp https://'],
   'Progress/Progress': ['1.webp https://'],
   'Hr/Hr': ['1.webp https://'],
+  'Table/Table': ['1.webp https://'],
   'Favicon/Favicon': ['1.webp https://'],
   'Emmet/Emmet': ['1.webp https://', 'article.webp https://clck.ru/3Tn2Do', '2.webp https://', '3.webp https://', '4.webp https://'],
   'Справочник/Spravochnik': ['1.webp https://webref.ru/html', '2.webp https://'],

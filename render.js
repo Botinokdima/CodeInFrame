@@ -289,6 +289,7 @@ function drag(e) {
     e.preventDefault();
     this.style.top = `${e.clientY - y}px`;
     this.style.left = `${e.clientX - x}px`;
+    this.style.transformOrigin = `${e.clientX - x}px`;
   }
 
   this.addEventListener('pointermove', positionElem);
@@ -297,7 +298,6 @@ function drag(e) {
     this.removeEventListener('pointermove', positionElem);
     this.removeEventListener('pointerup', onPointerUp);
     this.releasePointerCapture(e.pointerId);
-    this.style.cursor = '';
   });
 }
 
